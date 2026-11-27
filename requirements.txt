@@ -1,6 +1,5 @@
-<<<<<<< HEAD
+
+
 Flask
-=======
-Flask
->>>>>>> 55be742 (Initial commit)
+
 gunicorn
